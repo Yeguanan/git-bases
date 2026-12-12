@@ -1,0 +1,8 @@
+__pycache__/
+*.csv
+*.log
+.env
+cleaned_data/
+data_verified/
+tables/
+figures/

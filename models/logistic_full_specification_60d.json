@@ -1,0 +1,305 @@
+{
+  "horizon_days": 60,
+  "features": [
+    "sex",
+    "race",
+    "marital",
+    "income",
+    "residence",
+    "site",
+    "histology",
+    "grade",
+    "stage",
+    "age",
+    "tumor_size_mm",
+    "tumor_size_missing"
+  ],
+  "intercept": -0.5427961652644535,
+  "coefficients": {
+    "cat__sex_Female": -0.294178026276894,
+    "cat__sex_Male": -0.22525312132929481,
+    "cat__race_Black": -0.039388561702158174,
+    "cat__race_Other": -0.22099628647066683,
+    "cat__race_Unknown": -0.20319401276499738,
+    "cat__race_White": -0.0558522866683643,
+    "cat__marital_Married/cohabiting": -0.38607166600799253,
+    "cat__marital_Single/unmarried": 0.08653559994402112,
+    "cat__marital_Unknown": -0.21989508154220946,
+    "cat__income_45,000-74,999": -0.10373781673131864,
+    "cat__income_<45,000": -0.011309981853262874,
+    "cat__income_>=75,000": -0.3206306884054649,
+    "cat__income_Unknown": -0.0837526606161391,
+    "cat__residence_Metropolitan": -0.1786206061543736,
+    "cat__residence_Non-metropolitan": -0.20590532792906274,
+    "cat__residence_Unknown": -0.134905213522749,
+    "cat__site_Abdominal esophagus": 0.12135249752590763,
+    "cat__site_Cervical esophagus": -0.4153479299661273,
+    "cat__site_Esophagus NOS": 0.2134294292495059,
+    "cat__site_Lower third": -0.23851748483760027,
+    "cat__site_Middle third": -0.1239253982081156,
+    "cat__site_Overlapping lesion": 0.09117355011770077,
+    "cat__site_Thoracic esophagus NOS": -0.16115218668658288,
+    "cat__site_Upper third": -0.006443624800873348,
+    "cat__histology_Adenocarcinoma": -0.37209713475804174,
+    "cat__histology_Other histology": 0.031832320412659425,
+    "cat__histology_Squamous cell carcinoma": -0.1791663332608933,
+    "cat__grade_G1": -0.3947570080099067,
+    "cat__grade_G2": -0.1900470095042159,
+    "cat__grade_G3": 0.1386519898825378,
+    "cat__grade_G4": -0.002670220677795731,
+    "cat__grade_Unknown/Other": -0.07060889929678267,
+    "cat__stage_I": -0.25905614117679476,
+    "cat__stage_II": -1.0103685687940538,
+    "cat__stage_III": -0.741566265869324,
+    "cat__stage_IV": 0.9390565080863348,
+    "cat__stage_Unknown": 0.5525033201476857,
+    "age__age_sp_0": -0.009988412732446331,
+    "age__age_sp_1": -0.25354275453239195,
+    "age__age_sp_2": -1.1002353103578748,
+    "age__age_sp_3": -0.4090740372641595,
+    "age__age_sp_4": -0.4547389904079728,
+    "age__age_sp_5": 1.2298295768852174,
+    "size__tumor_size_mm_sp_0": -0.1388114984781602,
+    "size__tumor_size_mm_sp_1": -0.896331409805977,
+    "size__tumor_size_mm_sp_2": -0.1443765828841665,
+    "size__tumor_size_mm_sp_3": 0.20010667516713682,
+    "size__tumor_size_mm_sp_4": 0.32278671947462456,
+    "size__tumor_size_mm_sp_5": 0.12971656533111675,
+    "size_missing__tumor_size_missing": 0.39582951758979346
+  },
+  "recalibration": {
+    "intercept": -0.02191921427198006,
+    "slope": 0.985052819052188
+  },
+  "categorical_levels": {
+    "sex": [
+      "Female",
+      "Male"
+    ],
+    "race": [
+      "Black",
+      "Other",
+      "Unknown",
+      "White"
+    ],
+    "marital": [
+      "Married/cohabiting",
+      "Single/unmarried",
+      "Unknown"
+    ],
+    "income": [
+      "45,000-74,999",
+      "<45,000",
+      ">=75,000",
+      "Unknown"
+    ],
+    "residence": [
+      "Metropolitan",
+      "Non-metropolitan",
+      "Unknown"
+    ],
+    "site": [
+      "Abdominal esophagus",
+      "Cervical esophagus",
+      "Esophagus NOS",
+      "Lower third",
+      "Middle third",
+      "Overlapping lesion",
+      "Thoracic esophagus NOS",
+      "Upper third"
+    ],
+    "histology": [
+      "Adenocarcinoma",
+      "Other histology",
+      "Squamous cell carcinoma"
+    ],
+    "grade": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "Unknown/Other"
+    ],
+    "stage": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "Unknown"
+    ]
+  },
+  "numeric_transforms": {
+    "age": {
+      "imputation_median": [
+        66.0
+      ],
+      "degree": 3,
+      "knots": [
+        -36.0,
+        -18.0,
+        0.0,
+        18.0,
+        36.0,
+        54.0,
+        72.0,
+        90.0,
+        108.0,
+        126.0,
+        144.0
+      ],
+      "basis_coefficients": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "extrapolation": "constant",
+      "include_bias": false
+    },
+    "size": {
+      "imputation_median": [
+        50.0
+      ],
+      "degree": 3,
+      "knots": [
+        -148.25,
+        -98.5,
+        -48.75,
+        1.0,
+        50.75,
+        100.5,
+        150.25,
+        200.0,
+        249.75,
+        299.5,
+        349.25
+      ],
+      "basis_coefficients": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "extrapolation": "constant",
+      "include_bias": false
+    }
+  }
+}
