@@ -1,0 +1,3 @@
+Remove SEER mortality analysis project files
+
+Deletes the analysis scripts, dataset preparation and modeling utilities, figure and results tooling, saved logistic models, dependency list, and project documentation.
