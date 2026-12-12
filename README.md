@@ -1,5 +1,7 @@
 # Esophageal early mortality prediction using SEER
 
+Development and Internal Validation of Machine Learning Models for Early Mortality Following Esophageal Cancer Diagnosis in the SEER Program
+
 Research code for 30-day and 60-day mortality prediction. Eligible diagnoses from 2004–2022 are split by outcome into 70% training and 30% held-out validation, separately for each endpoint. This is random internal validation, not temporal or external validation.
 
 ## Final model and calculator
